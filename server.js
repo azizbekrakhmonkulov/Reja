@@ -2,7 +2,7 @@ const http = require("http");
 const mongodb = require("mongodb");
 
 const connectionString =
-  "mongodb+srv://justin:UkzqPcPOpAodPqxA@cluster0.wbjad.mongodb.net/Reja";
+  "mongodb+srv://Daniel:imxeOPflrztFsFVG@cluster0.augxejm.mongodb.net/Reja";
 
 mongodb.connect(
   connectionString,
